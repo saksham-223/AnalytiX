@@ -1,0 +1,30 @@
+body{
+font-family: Arial;
+background:#1e1e1e;
+color:white;
+text-align:center;
+}
+
+textarea{
+width:80%;
+height:250px;
+margin:20px;
+font-size:14px;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+background:#007acc;
+color:white;
+border:none;
+}
+
+pre{
+background:#111;
+padding:20px;
+width:80%;
+margin:auto;
+text-align:left;
+}
